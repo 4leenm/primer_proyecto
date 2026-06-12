@@ -1,2 +1,2 @@
 # primer_proyecto
-Practica de creación de proyectos
+Aprendiendo a utilizar Git y Github.
